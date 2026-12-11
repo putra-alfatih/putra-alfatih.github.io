@@ -1,0 +1,61 @@
+.brand-mark {
+  display: inline-grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  border-radius: 10px;
+  background: var(--yellow);
+  color: var(--navy);
+  font-weight: 800;
+}
+
+.brand small {
+  margin-top: 1px;
+  letter-spacing: .1em;
+}
+
+.hero .text-secondary {
+  color: #64758a !important;
+}
+
+.help-intro {
+  max-width: 720px;
+}
+
+.static-notice {
+  padding: 1rem 1.15rem;
+  border: 1px solid #e8d78e;
+  border-radius: 12px;
+  background: #fff9e6;
+  color: #51451f;
+  line-height: 1.6;
+}
+
+.static-notice-dark {
+  border-color: #506782;
+  background: #203d60;
+  color: #fff;
+}
+
+.education-article {
+  min-height: 100%;
+}
+
+.education-article p:last-child {
+  margin-bottom: 0;
+}
+
+.education-item[hidden] {
+  display: none !important;
+}
+
+.footer-links a {
+  color: #fff;
+}
+
+@media (max-width: 575px) {
+  .brand {
+    font-size: .95rem;
+  }
+}

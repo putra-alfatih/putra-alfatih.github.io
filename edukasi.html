@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183252">
+  <meta name="description" content="Materi edukasi tentang pencegahan kekerasan dan dukungan yang aman.">
+  <title>Edukasi | Ruang Aman PPKPT</title>
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <link href="assets/css/static-site.css" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+  <div class="container">
+    <a class="navbar-brand brand d-flex align-items-center gap-2" href="index.html">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span>Ruang Aman PPKPT<small>INFORMASI &amp; EDUKASI</small></span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Buka navigasi">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <div class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+        <a class="nav-link" href="index.html">Beranda</a>
+        <a class="nav-link active" aria-current="page" href="edukasi.html">Edukasi</a>
+        <a class="nav-link" href="regulasi.html">Regulasi &amp; panduan</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<main class="container section-space">
+  <header class="section-heading mb-4">
+    <div class="eyebrow">Edukasi &amp; pencegahan</div>
+    <h1 class="h2 mt-2">Semua materi</h1>
+    <p>Gunakan pencarian atau kategori untuk menemukan informasi yang Anda butuhkan.</p>
+  </header>
+
+  <form class="content-card row g-3 align-items-end mb-4" id="education-filters" role="search">
+    <div class="col-md-7">
+      <label class="form-label" for="education-search">Kata kunci</label>
+      <input class="form-control" id="education-search" type="search" placeholder="Cari judul atau isi materi" autocomplete="off">
+    </div>
+    <div class="col-md-3">
+      <label class="form-label" for="education-category">Kategori</label>
+      <select class="form-select" id="education-category">
+        <option value="">Semua kategori</option>
+        <option value="pengenalan">Pengenalan</option>
+        <option value="relasi">Relasi sehat</option>
+        <option value="dukungan">Dukungan</option>
+      </select>
+    </div>
+    <div class="col-md-2 d-grid">
+      <button class="btn btn-primary" type="reset">Atur ulang</button>
+    </div>
+    <div class="small-label" id="education-count" aria-live="polite"></div>
+  </form>
+
+  <div class="row g-3" id="education-list">
+    <div class="col-lg-6 education-item" data-category="pengenalan" data-search="kenali bentuk kekerasan fisik psikis seksual perundungan diskriminasi tanda batas perilaku">
+      <article class="info-card education-article" id="kenali">
+        <div class="card-index">Pengenalan</div>
+        <h2 class="h5 mt-3">Kenali bentuk kekerasan</h2>
+        <p>Kekerasan dapat terjadi dalam berbagai bentuk, termasuk tindakan fisik, ucapan atau perilaku yang merendahkan, kekerasan seksual, perundungan, dan diskriminasi. Dampak dan situasi setiap orang dapat berbeda.</p>
+        <p>Jika suatu perilaku membuat Anda merasa tidak aman atau batas Anda dilanggar, Anda berhak mencari dukungan. Anda tidak perlu memastikan sendiri istilah atau kategorinya sebelum berbicara dengan petugas yang berwenang.</p>
+      </article>
+    </div>
+    <div class="col-lg-6 education-item" data-category="relasi" data-search="persetujuan batas pribadi relasi setara menghormati komunikasi bebas tekanan">
+      <article class="info-card education-article" id="persetujuan">
+        <div class="card-index">Relasi sehat</div>
+        <h2 class="h5 mt-3">Persetujuan &amp; batas pribadi</h2>
+        <p>Persetujuan perlu diberikan secara bebas, jelas, dan tanpa tekanan. Seseorang dapat menyampaikan batas atau berubah pikiran; diam atau tidak melawan bukan berarti setuju.</p>
+        <p>Komunikasi yang saling menghormati berarti mendengarkan jawaban, tidak memaksa, dan menghargai batas pribadi setiap orang.</p>
+      </article>
+    </div>
+    <div class="col-lg-6 education-item" data-category="dukungan" data-search="saksi peduli respons aman dukungan dengarkan jangan menyalahkan kerahasiaan">
+      <article class="info-card education-article" id="saksi">
+        <div class="card-index">Dukungan</div>
+        <h2 class="h5 mt-3">Jadilah saksi yang peduli</h2>
+        <p>Jika aman, tanyakan apa yang dibutuhkan orang tersebut. Dengarkan tanpa menyalahkan, hormati pilihan dan privasinya, serta tawarkan untuk menemani menghubungi layanan dukungan resmi.</p>
+        <p>Jangan menyebarkan cerita atau bukti tanpa izin. Hindari menghadapi situasi berisiko sendirian; keselamatan semua pihak harus diutamakan.</p>
+      </article>
+    </div>
+    <div class="col-lg-6 education-item" data-category="dukungan" data-search="mendukung penyintas bantuan rahasia pilihan kendali pendamping">
+      <article class="info-card education-article" id="dukungan">
+        <div class="card-index">Dukungan</div>
+        <h2 class="h5 mt-3">Memberi dukungan tanpa menghakimi</h2>
+        <p>Berikan ruang bagi orang tersebut untuk bercerita sesuai kenyamanannya. Gunakan kalimat yang menunjukkan kepedulian, dan hindari pertanyaan yang menyiratkan bahwa ia bersalah.</p>
+        <p>Tawarkan informasi tentang kanal resmi dan biarkan ia menentukan langkah berikutnya, kecuali ada kondisi darurat yang memerlukan bantuan segera.</p>
+      </article>
+    </div>
+  </div>
+  <div class="content-card d-none mt-3" id="education-empty" role="status">
+    <h2 class="h5">Tidak ada materi yang cocok.</h2>
+    <p class="mb-0">Coba kata kunci atau kategori lain.</p>
+  </div>
+  <p class="small-label mt-4">Materi ini bersifat informasi umum dan tidak menggantikan pendampingan atau kebijakan resmi institusi.</p>
+</main>
+
+<footer class="footer mt-5">
+  <div class="container py-4 d-flex flex-column flex-md-row justify-content-between gap-3">
+    <div><strong>Ruang Aman PPKPT</strong><div class="small text-white-50">Versi statis untuk informasi; bukan kanal pelaporan.</div></div>
+    <nav class="footer-links d-flex gap-3" aria-label="Navigasi footer"><a href="index.html">Beranda</a><a href="regulasi.html">Panduan</a></nav>
+  </div>
+</footer>
+<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
